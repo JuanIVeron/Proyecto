@@ -1,11 +1,10 @@
- To-Do App
+To-Do App
 
 Aplicación web para gestión de tareas desarrollada con JavaScript.
 
- Demo
 https://juaniveron.github.io/Proyecto/
 
- Tecnologías
+ Tecnologías implementadas
 - HTML5
 - CSS3
 - JavaScript
@@ -16,5 +15,5 @@ https://juaniveron.github.io/Proyecto/
 - Eliminar tareas
 - Persistencia con LocalStorage
 
-Autor
+ Autor
 Juan Ignacio Verón
